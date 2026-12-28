@@ -1,6 +1,4 @@
-<img width="600" height="1000" alt="calendar" src="https://github.com/user-attachments/assets/f96b1ac8-b19c-4882-b541-a664cea54e7d" />
-<img width="600" height="1000" alt="today" src="https://github.com/user-attachments/assets/3793dac1-8fbf-40a8-bc5f-040fe819f388" />
-<img width="600" height="1000" alt="progress" src="https://github.com/user-attachments/assets/ae157c89-075c-4829-8757-44214290a83a" />
+
 # Daily Arc
 
 <div align="center">
@@ -14,11 +12,9 @@ Daily Arc helps you focus on a few priorities, build routines that fit your day,
 
 ## Screenshots
 
-<p align="center">
-  <img src="assets/screenshots/today.png" width="32%" alt="Today screen with priorities, routines, and daily progress">
-  <img src="assets/screenshots/calendar.png" width="32%" alt="Monthly calendar with daily completion rings">
-  <img src="assets/screenshots/progress.png" width="32%" alt="Progress screen with streaks and consistency charts">
-</p>
+<img width="500" height="1000" alt="calendar" src="https://github.com/user-attachments/assets/f96b1ac8-b19c-4882-b541-a664cea54e7d" />
+<img width="600" height="1000" alt="today" src="https://github.com/user-attachments/assets/3793dac1-8fbf-40a8-bc5f-040fe819f388" />
+<img width="600" height="1000" alt="progress" src="https://github.com/user-attachments/assets/ae157c89-075c-4829-8757-44214290a83a" />
 
 <p align="center"><sub>Screenshots use illustrative sample data.</sub></p>
 
