@@ -12,9 +12,9 @@ Daily Arc helps you focus on a few priorities, build routines that fit your day,
 
 ## Screenshots
 
-<img width="200" height="500" alt="calendar" src="https://github.com/user-attachments/assets/f96b1ac8-b19c-4882-b541-a664cea54e7d" />
-<img width="200" height="500" alt="today" src="https://github.com/user-attachments/assets/3793dac1-8fbf-40a8-bc5f-040fe819f388" />
-<img width="200" height="500" alt="progress" src="https://github.com/user-attachments/assets/ae157c89-075c-4829-8757-44214290a83a" />
+<img width="250" height="500" alt="calendar" src="https://github.com/user-attachments/assets/f96b1ac8-b19c-4882-b541-a664cea54e7d" />
+<img width="250" height="500" alt="today" src="https://github.com/user-attachments/assets/3793dac1-8fbf-40a8-bc5f-040fe819f388" />
+<img width="250" height="500" alt="progress" src="https://github.com/user-attachments/assets/ae157c89-075c-4829-8757-44214290a83a" />
 
 <p align="center"><sub>Screenshots use illustrative sample data.</sub></p>
 
