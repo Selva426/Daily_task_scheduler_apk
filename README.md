@@ -1,3 +1,6 @@
+<img width="600" height="1000" alt="calendar" src="https://github.com/user-attachments/assets/f96b1ac8-b19c-4882-b541-a664cea54e7d" />
+<img width="600" height="1000" alt="today" src="https://github.com/user-attachments/assets/3793dac1-8fbf-40a8-bc5f-040fe819f388" />
+<img width="600" height="1000" alt="progress" src="https://github.com/user-attachments/assets/ae157c89-075c-4829-8757-44214290a83a" />
 # Daily Arc
 
 <div align="center">
